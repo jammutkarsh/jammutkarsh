@@ -35,7 +35,7 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [MaxeThis/HouseMaxer](https://github.com/MaxeThis/HouseMaxer) - A smart apartment on a Raspberry Pi: Home Assistant guides, code, parts list and AI prompts (1 day ago)
+- [MaxeThis/HouseMaxer](https://github.com/MaxeThis/HouseMaxer) - A smart apartment on a Raspberry Pi: Home Assistant guides, code, parts list and AI prompts (2 days ago)
 - [lite-xl/lite-xl](https://github.com/lite-xl/lite-xl) - A lightweight text editor written in Lua (1 week ago)
 - [lotusdblabs/lotusdb](https://github.com/lotusdblabs/lotusdb) - Most advanced key-value database written in Go, extremely fast, compatible with LSM tree and B+ tree. (1 week ago)
 
