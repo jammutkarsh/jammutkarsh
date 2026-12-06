@@ -35,7 +35,7 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [lancedb/lancedb](https://github.com/lancedb/lancedb) - Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. (3 days ago)
+- [lancedb/lancedb](https://github.com/lancedb/lancedb) - Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. (4 days ago)
 - [MaxeThis/HouseMaxer](https://github.com/MaxeThis/HouseMaxer) - A smart apartment on a Raspberry Pi: Home Assistant guides, code, parts list and AI prompts (1 week ago)
 - [lite-xl/lite-xl](https://github.com/lite-xl/lite-xl) - A lightweight text editor written in Lua (2 weeks ago)
 
