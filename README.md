@@ -35,7 +35,7 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [cactus-compute/cactus](https://github.com/cactus-compute/cactus) - Sub-50mb agentic, voice and vision intelligence for consumer devices. (4 days ago)
+- [cactus-compute/cactus](https://github.com/cactus-compute/cactus) - Sub-50mb agentic, voice and vision intelligence for consumer devices. (5 days ago)
 - [lancedb/lancedb](https://github.com/lancedb/lancedb) - Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less. (1 week ago)
 - [MaxeThis/HouseMaxer](https://github.com/MaxeThis/HouseMaxer) - A smart apartment on a Raspberry Pi: Home Assistant guides, code, parts list and AI prompts (2 weeks ago)
 
