@@ -35,9 +35,9 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [spf13/fileflow](https://github.com/spf13/fileflow) - A robust set of utilities to safely move, copy, and rename files even across different drives/filesystems (1 day ago)
-- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. (1 day ago)
-- [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (1 day ago)
+- [spf13/fileflow](https://github.com/spf13/fileflow) - A robust set of utilities to safely move, copy, and rename files even across different drives/filesystems (2 days ago)
+- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. (2 days ago)
+- [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code) (2 days ago)
 
 ## 🔗 Links
 
