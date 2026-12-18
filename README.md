@@ -35,9 +35,9 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [spf13/afero](https://github.com/spf13/afero) - The Universal Filesystem Abstraction for Go (1 day ago)
-- [spf13/pathologize](https://github.com/spf13/pathologize) - Clean paths to ensure safe to use on all modern FS/OSs (1 day ago)
-- [spf13/fileflow](https://github.com/spf13/fileflow) - A robust set of utilities to safely move, copy, and rename files even across different drives/filesystems (3 days ago)
+- [spf13/afero](https://github.com/spf13/afero) - The Universal Filesystem Abstraction for Go (2 days ago)
+- [spf13/pathologize](https://github.com/spf13/pathologize) - Clean paths to ensure safe to use on all modern FS/OSs (2 days ago)
+- [spf13/fileflow](https://github.com/spf13/fileflow) - A robust set of utilities to safely move, copy, and rename files even across different drives/filesystems (4 days ago)
 
 ## 🔗 Links
 
