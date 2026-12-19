@@ -35,9 +35,9 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [spf13/afero](https://github.com/spf13/afero) - The Universal Filesystem Abstraction for Go (2 days ago)
-- [spf13/pathologize](https://github.com/spf13/pathologize) - Clean paths to ensure safe to use on all modern FS/OSs (2 days ago)
-- [spf13/fileflow](https://github.com/spf13/fileflow) - A robust set of utilities to safely move, copy, and rename files even across different drives/filesystems (4 days ago)
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (1 day ago)
+- [web-casa/divemakeup](https://github.com/web-casa/divemakeup) - Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP. (1 day ago)
+- [nielsmouthaan/ejectify-macos](https://github.com/nielsmouthaan/ejectify-macos) - Ejectify automatically unmounts external volumes when your Mac starts sleeping, and mounts them again after it wakes up. (1 day ago)
 
 ## 🔗 Links
 
