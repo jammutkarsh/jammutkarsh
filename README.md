@@ -35,9 +35,9 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [LibRaw/LibRaw](https://github.com/LibRaw/LibRaw) - LibRaw is a library for reading RAW files from digital cameras (1 day ago)
-- [bout2bus/thepiratebay-proxy-list](https://github.com/bout2bus/thepiratebay-proxy-list) - Working The Pirate Bay proxy list 2026. Updated daily with fast, secure TPB mirrors. Unblock The Pirate Bay in UK, US, Australia & 30+ countries. 100% verified proxies. (1 day ago)
-- [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) - A native macOS launcher built for productivity. Fast, lightweight, and open source. (2 days ago)
+- [voidcosmos/npkill](https://github.com/voidcosmos/npkill) - Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹 (1 day ago)
+- [LibRaw/LibRaw](https://github.com/LibRaw/LibRaw) - LibRaw is a library for reading RAW files from digital cameras (2 days ago)
+- [bout2bus/thepiratebay-proxy-list](https://github.com/bout2bus/thepiratebay-proxy-list) - Working The Pirate Bay proxy list 2026. Updated daily with fast, secure TPB mirrors. Unblock The Pirate Bay in UK, US, Australia & 30+ countries. 100% verified proxies. (2 days ago)
 
 ## 🔗 Links
 
