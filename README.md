@@ -35,9 +35,9 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [voidcosmos/npkill](https://github.com/voidcosmos/npkill) - Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹 (1 day ago)
-- [LibRaw/LibRaw](https://github.com/LibRaw/LibRaw) - LibRaw is a library for reading RAW files from digital cameras (2 days ago)
-- [bout2bus/thepiratebay-proxy-list](https://github.com/bout2bus/thepiratebay-proxy-list) - Working The Pirate Bay proxy list 2026. Updated daily with fast, secure TPB mirrors. Unblock The Pirate Bay in UK, US, Australia & 30+ countries. 100% verified proxies. (2 days ago)
+- [boxd-sh/virtax](https://github.com/boxd-sh/virtax) - Fast microVMs with orchestration, storage and networking under one API. (1 day ago)
+- [christianrubiales/system-design-simulator](https://github.com/christianrubiales/system-design-simulator) - Interactive System Design Interview Simulator - fork from vijaygupta18 (1 day ago)
+- [nishant-Tiwari24/cracked](https://github.com/nishant-Tiwari24/cracked) - Skills for getting hired. Company-wise mock interviews, OAs with hidden tests and brutal resume roasts for 470+ companies, straight from your terminal. (1 day ago)
 
 ## 🔗 Links
 
