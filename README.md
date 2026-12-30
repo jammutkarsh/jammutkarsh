@@ -35,9 +35,9 @@ If you find something cool here and want to collaborate, hit me up! Maybe **we c
 
 ## ⭐ Recent Stars
 
-- [boxd-sh/virtax](https://github.com/boxd-sh/virtax) - Fast microVMs with orchestration, storage and networking under one API. (2 days ago)
-- [christianrubiales/system-design-simulator](https://github.com/christianrubiales/system-design-simulator) - Interactive System Design Interview Simulator - fork from vijaygupta18 (2 days ago)
-- [nishant-Tiwari24/cracked](https://github.com/nishant-Tiwari24/cracked) - Skills for getting hired. Company-wise mock interviews, OAs with hidden tests and brutal resume roasts for 470+ companies, straight from your terminal. (2 days ago)
+- [missuo/tokens](https://github.com/missuo/tokens) - Track, visualize, and compete on your AI coding-assistant token usage — CLI + web leaderboard. A fork of junhoyeo/tokscale. (1 day ago)
+- [LiveContainer/LiveContainer](https://github.com/LiveContainer/LiveContainer) - Run iOS apps without actually installing them! (1 day ago)
+- [boxd-sh/virtax](https://github.com/boxd-sh/virtax) - Fast microVMs with orchestration, storage and networking under one API. (3 days ago)
 
 ## 🔗 Links
 
